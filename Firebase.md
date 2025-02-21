@@ -24,6 +24,10 @@ Para desativar esse modo dev
 adb shell setprop debug.firebase.analytics.app .none.
 ```
 
+Não esqueça de configurar lá na google play console
+![Screenshot 2025-02-21 at 00 22 35](https://github.com/user-attachments/assets/cd08ac64-fdd8-4060-9844-1ba2b4fb5504)
+
+
 # Crashlytics [link](https://firebase.google.com/docs/crashlytics/get-started?platform=flutter)
 Setup bem simples praticamente só instalar a lib pq o analytics e o flutter já estavam instalados
 
