@@ -16,54 +16,17 @@ For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
 
-## Assets
-
-The `assets` directory houses images, fonts, and any other files you want to
-include with your application.
-
-The `assets/images` directory contains [resolution-aware
-images](https://flutter.dev/to/resolution-aware-images).
-
 ## Localization
 
 This project generates localized messages based on arb files found in
-the `lib/src/localization` directory.
+the `lib/presentation/core/localization` directory.
 
 To support additional languages, please visit the tutorial on
 [Internationalizing Flutter apps](https://flutter.dev/to/internationalization).
 
 ---
 
----
 
-## Teste
-
-[video teste de integração](https://www.youtube.com/watch?v=GEvNj7uogYE)  
-[video firebase test lab](https://www.youtube.com/watch?v=RBoMdhPQX1s&t=150s)
-
-Rodar o teste com cobertura
-
-```
-flutter test --coverage
-```
-
-Para rodar todos os testes
-
-```console
-flutter test
-```
-
-Rodar os teste de integarção
-
-```
-flutter test integration_test/app_test.dart
-```
-
-com o driver
-
-```
-flutter drive --target=integration_test/app_test.dart
-```
 
 ## Dependencies
 
