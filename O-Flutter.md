@@ -3,11 +3,6 @@
 
 # Comandos
 
-Baixar as dependencias
-```
-fvm flutter pub get
-```
-
 Rodar o app
 ```
 fvm flutter run
@@ -27,10 +22,28 @@ Buildar ios
 ```
 flutter build ios
 ```
+# Dependências
+Tem elas no site [pub.dev](https://pub.dev/)  
 
-Rodar os testes
+Baixar as dependencias
+```
+fvm flutter pub get
+```
+
+Para instalar (normalmente)
+```
+flutter pub add <nome_do_safado>
+```
+
+# Testes
+
+## Testes unitários e de integração
+estão na pasta `test/` e as funçãozinhas utilitárias deles na pasta `testing/`.  
+
+Para rodar os testes
 ```
 flutter test
 ```
 
-
+# Arquitetura
+Seguindo a recomendação da google [tutorial ](https://docs.flutter.dev/app-architecture)
