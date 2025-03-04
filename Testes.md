@@ -35,8 +35,9 @@ flutter test --coverage
 
 
 # Como testar o meu app em vários dispositivos diferentes
-Firebase test lab. Tem um setup, que dá para integrar com as actions para mandar para a nuvem (firebase) testar. 
-A idéia aqui é mandar para a google testar em vários dispositivos diferentes (AWS device farm faz a mesma coisa).  
+Firebase test lab [tutorial](https://www.youtube.com/watch?v=Lo5Wr716fx0). Tem um setup, que dá para integrar com as actions para mandar para a nuvem (firebase) testar. 
+A idéia aqui é mandar para a google testar em vários dispositivos diferentes (AWS device farm faz a mesma coisa).
+  
 
 
 
