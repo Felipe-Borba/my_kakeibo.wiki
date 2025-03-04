@@ -16,10 +16,29 @@ Rodar o teste com cobertura
 flutter test --coverage
 ```
 
+
+
 # Bibliotecas legais de se conhecer para testes no flutter
 
-- [golden_toolkit](https://pub.dev/packages/golden_toolkit) discontinued  
+- [golden_toolkit](https://pub.dev/packages/golden_toolkit) (discontinued)    
   Bate screenshots da tela e serve mais para teste de regreção onde por exemplo: uma mudança no botão (add novo parâmetro) não estragou outras telas que usam esse botão
+- [alchemist](https://pub.dev/packages/alchemist)  
+  Mesma coisa que o `golden_toolkit`
+- [patrol](https://pub.dev/packages/patrol).  
+  Controla algumas coisas nativas do app para teste, como desativar o wifi, voltada para teste de integração. 
+- [fluttium](https://pub.dev/packages/fluttium).  
+  E2E test framework. Permite escrever teste de fluxo de usuário para o app flutter, basicamente escrevo um yaml e o fluttium simula um usuario usando o meu app, inspirado na plataforma maestro.  
+- [honey](https://pub.dev/packages/honey).  
+  E2E test framework
+- [convenient_test](https://pub.dev/packages/convenient_test).  
+  Ajuda no ambiente de teste, parece o selenium que filma o teste e tem uma idezinha bonitinha com um monte de coisa.
+
+
+# Como testar o meu app em vários dispositivos diferentes
+Firebase test lab. Tem um setup, que dá para integrar com as actions para mandar para a nuvem (firebase) testar. 
+A idéia aqui é mandar para a google testar em vários dispositivos diferentes (AWS device farm faz a mesma coisa).  
+
+
 
 # Introdução ao Robot Pattern e Testes de Integração no Flutter
 
