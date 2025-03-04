@@ -1,5 +1,3 @@
-# Testes
-
 _Possivelmente eu estou me confundindo aqui os tipos de teste no flutter em saber o que é unitário, integração e e2e_
 
 ## Testes unitários de widget e de integração [FlutterDoc](https://docs.flutter.dev/testing)
@@ -17,6 +15,11 @@ Rodar o teste com cobertura
 ```
 flutter test --coverage
 ```
+
+# Bibliotecas legais de se conhecer para testes no flutter
+
+- [golden_toolkit](https://pub.dev/packages/golden_toolkit) discontinued  
+  Bate screenshots da tela e serve mais para teste de regreção onde por exemplo: uma mudança no botão (add novo parâmetro) não estragou outras telas que usam esse botão
 
 # Introdução ao Robot Pattern e Testes de Integração no Flutter
 
