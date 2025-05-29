@@ -22,7 +22,12 @@ This project generates localized messages based on arb files found in
 the `lib/presentation/core/localization` directory.
 
 To support additional languages, please visit the tutorial on
-[Internationalizing Flutter apps](https://flutter.dev/to/internationalization).
+[Internationalizing Flutter apps](https://flutter.dev/to/internationalization).  
+
+To rebuild the arb file
+```
+flutter gen-l10n
+```
 
 ---
 
