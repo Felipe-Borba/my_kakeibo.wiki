@@ -5,5 +5,5 @@ This package fits well with [flutter_launcher_icons](https://pub.dev/packages/fl
 # Basic usage
 after config `flavorizr.yaml` run
 ```
-dart run flutter_flavorizr
+flutter pub run flutter_flavorizr
 ```
