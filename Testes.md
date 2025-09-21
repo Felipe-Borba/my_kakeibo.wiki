@@ -34,6 +34,19 @@ flutter test --coverage
   Ajuda no ambiente de teste, parece o selenium que filma o teste e tem uma idezinha bonitinha com um monte de coisa.
 
 
+# Golden Test
+Testes golden são uma abordagem para validar visualmente componentes da interface do Flutter. Eles comparam a renderização atual de um widget com uma imagem de referência ("golden image") previamente aprovada. Se houver qualquer diferença visual, o teste falha, indicando que algo mudou na aparência do widget.
+
+Esses testes são úteis para detectar regressões visuais, como alterações inesperadas em layouts, cores, fontes ou espaçamentos. Eles ajudam a garantir que mudanças no código não afetem negativamente a interface do usuário, especialmente em componentes compartilhados ou críticos.
+
+Golden tests são recomendados quando a consistência visual é importante, como em bibliotecas de componentes, telas principais do app ou elementos que seguem um design system.
+
+Para atualizar as imagens golden após uma alteração intencional na interface, utilize o comando:
+
+```bash
+flutter test --update-goldens
+```
+
 # Como testar o meu app em vários dispositivos diferentes
 Firebase test lab [tutorial](https://www.youtube.com/watch?v=Lo5Wr716fx0). Tem um setup, que dá para integrar com as actions para mandar para a nuvem (firebase) testar. 
 A idéia aqui é mandar para a google testar em vários dispositivos diferentes (AWS device farm faz a mesma coisa).
